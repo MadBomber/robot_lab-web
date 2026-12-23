@@ -13,7 +13,7 @@ gem "flog"
 gem "reek"
 gem "rubocop"
 
-gem "minitest", "~> 5.16"
+gem "minitest"
 gem "minitest-reporters"
 gem "rack-test"
 gem "simplecov", require: false
