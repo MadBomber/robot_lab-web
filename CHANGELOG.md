@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Changed
+
+- Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
+
 ## [0.6.1] - 2026-11-19
 
 ### Changed
