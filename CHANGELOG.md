@@ -2,6 +2,7 @@
 
 ### Changed
 
+- Requires `phlex` 2.4.2 or newer, which fixes published XSS and memory-exhaustion advisories (GHSA-4859-2mvh-r787, GHSA-6gjg-cqh9-p2xm, GHSA-fxxw-9rf3-3f2w, GHSA-jjpx-qcfc-pqwp).
 - Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
 
 ## [0.6.1] - 2026-11-19
